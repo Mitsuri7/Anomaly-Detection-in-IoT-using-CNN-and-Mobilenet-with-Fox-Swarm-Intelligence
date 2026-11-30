@@ -1,6 +1,7 @@
 # Anomaly Detection in IoT using CNN and MobileNet with Fox Swarm Intelligence
 
-> **Status:** Research Implementation (Accepted for Conference Presentation)  
+> **Status:** Research Project / Unpublished Manuscript)
+  
 > **Authors:** Vanshika, Arunima Jaiswal, Tanisha Kindo, Kirti Singh — *Department of Computer Science and Engineering, Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi*
 
 ---
